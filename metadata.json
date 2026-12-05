@@ -1,0 +1,8 @@
+{
+  "name": "ImageToPDF",
+  "description": "Convert JPG, PNG and WEBP images to PDF online for free. Combine multiple images into one PDF, reorder, rotate and download instantly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
